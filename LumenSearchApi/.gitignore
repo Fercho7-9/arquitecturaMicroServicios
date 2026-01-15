@@ -1,0 +1,13 @@
+phpunit
+bootstrap/app.php
+bootstrap/cache/
+config
+storage
+*.log
+.env
+.env.*.php
+.env.*.backup
+.phpunit.result.cache
+/vendor
+.idea
+.vscode
